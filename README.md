@@ -14,7 +14,7 @@ An end-to-end analysis of a 337-response survey on how accessible and usable eig
 
 ## Key findings
 - **Apple TV+ ranks first (3.84) and Paramount+ last (3.17).**
-- **Netflix (3.61) and HBO Max (3.58) are within 0.03 of each other,** close enough that one more wave could swap them.
+- **Netflix (3.61) and HBO Max (3.58) are within 0.03 of each other,** a small descriptive difference; the analysis does not establish statistical separation.
 - **Audio description activation is the biggest pain point.** It had the widest gap of any aspect measured (1.20 points between the best and worst service) and audio description discovery and activation dominate the open-ended complaints.
 - **Independent volume control is the weakest aspect overall:** it is the lowest-scoring aspect for six of the eight services and falls below the neutral midpoint for four.
 - **The most common request is standardization:** one consistent way to find and turn on audio description everywhere.
@@ -23,7 +23,7 @@ An end-to-end analysis of a 337-response survey on how accessible and usable eig
 
 *Mean overall rating on a 1-5 scale, n = 337. The horizontal axis starts at 2.6 to make differences between services visible.*
 
-## Approach
+## Survey methodology
 1. **Pulled summary data** from SurveyMonkey for ratings and closed-ended questions, and used it as the source of truth for every chart and table.
 2. **Compiled open-ended responses** from per-question SurveyMonkey exports and checked each question's response count against the export's own total.
 3. **Applied a documented filtering rule:** only literal "N/A" answers are excluded; short substantive answers such as "None" or "nothing" are kept and counted.
@@ -31,7 +31,7 @@ An end-to-end analysis of a 337-response survey on how accessible and usable eig
 5. **Recoded open-text country answers** into US / non-US, with state and city answers counted as US.
 6. **Verified before publishing:** 41 questions, 71 charts, all 72 rating means present, 28 pairwise comparisons, and every comment count matching its source data.
 
-## Judgment calls
+## Coding conventions and limitations
 - **Sentiment scoring is framing-based:** on a "most frustrating challenge" question, a response that names a problem counts as negative even without negative wording. The method is described in the report's method section.
 - **Country recoding** treats Puerto Rico and sub-national answers as US.
 
